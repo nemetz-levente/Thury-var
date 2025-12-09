@@ -1,0 +1,365 @@
+:root {
+    --color-primary: #8b4513;
+    --color-secondary: #c08000;
+    --color-text-dark: #333;
+    --color-text-light: #f4f4f4;
+    --color-bg-dark: #1e1e1e;
+    --color-bg-light: #fcfcfc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-light);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Old Standard TT', serif;
+    color: var(--color-primary);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 3rem auto;
+    width: 80%;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 5rem 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--color-primary);
+}
+
+/* --- Navigáció és Hero --- */
+#main-header {
+    background: var(--color-bg-dark);
+    border-bottom: 3px solid var(--color-secondary);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+.cta-nav {
+    background-color: var(--color-secondary);
+    color: var(--color-text-dark) !important;
+    padding: 8px 15px;
+    border-radius: 4px;
+}
+
+.hero {
+    background: url('thury_var_hero.jpg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: var(--color-text-light);
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    color: var(--color-text-light);
+    margin-bottom: 2rem;
+}
+
+.main-cta {
+    display: inline-block;
+    background: var(--color-secondary);
+    color: var(--color-text-dark);
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+}
+
+.secondary-cta {
+    background-color: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+/* --- Történet/Részletezett Szakasz --- */
+.history-detail {
+    display: flex;
+    align-items: center;
+    margin-bottom: 4rem;
+    gap: 3rem;
+}
+
+.history-detail h3 {
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.history-detail .text-content {
+    flex: 2;
+}
+
+.history-detail .image-content {
+    flex: 1;
+    min-width: 300px;
+    height: 350px;
+    background-color: #ddd;
+    border: 3px solid var(--color-secondary);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.history-detail.align-right {
+    flex-direction: row-reverse;
+}
+
+/* --- A Vár Jelene (Feature Grid) --- */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.feature-item {
+    padding: 2rem;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.feature-item .icon {
+    font-size: 3rem;
+    display: block;
+    color: var(--color-secondary);
+    text-align: center;
+}
+
+.feature-item h3 {
+    text-align: center;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 0.5rem;
+}
+
+.feature-item ul {
+    list-style: square;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+    padding-left: 0;
+}
+
+/* --- Programok --- */
+.section-programs {
+    background-color: #f0f0f0;
+}
+
+.program-calendar-preview {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.event-box {
+    flex: 1 1 400px;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.event-box h4 {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 0.5rem;
+}
+
+/* --- Jegyvásárlás --- */
+.section-tickets {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-light);
+}
+
+.section-tickets .section-title {
+    color: var(--color-secondary);
+}
+
+.ticket-wrapper {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.ticket-prices, .ticket-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.ticket-prices h3 {
+    color: var(--color-secondary);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-light);
+}
+
+table, tr, td {
+    border: none;
+    padding: 10px 0;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ticket-form {
+    background: var(--color-primary);
+    padding: 2rem;
+    border-radius: 6px;
+}
+
+.ticket-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.ticket-form input,
+.ticket-form select {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.total-display span {
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+/* --- Kapcsolat --- */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+}
+
+.contact-form-area input,
+.contact-form-area textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.address-details {
+    padding-left: 2rem;
+    border-left: 3px solid var(--color-primary);
+}
+
+.map-placeholder {
+    height: 250px;
+    background-color: #ddd;
+    margin-top: 1.5rem;
+    border: 1px solid #ccc;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--color-bg-dark);
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* --- Reszponzivitás (Minimalista) --- */
+@media (max-width: 992px) {
+    .ticket-wrapper, .contact-layout {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .history-detail {
+        flex-direction: column !important;
+    }
+    .history-detail .image-content {
+        order: -1;
+    }
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+    .address-details {
+        border-left: none;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    nav ul {
+        display: none;
+    }
+    nav {
+        justify-content: center;
+    }
+}
