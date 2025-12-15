@@ -1,70 +1,68 @@
-<!-- Történet: Thury vár valós története 
-1.A vár jelene: jelenleg mi történik a várban, miként hasznosul a történelmi helyszín
-2.Programok: akár naptár készítésével (haladó), egy egész éves programsorozat megjelenítése
-3.Elérhetőség, kapcsolat: kapcsolatfelvételi űrlap, elérhetőségi információk
-4.Jegyvásárlás: űrlap a különböző kedvezmények stb. kivitelezésével. Statikus, számolást, nem kell végezni (maximum haladó tanulók esetén)
-
-Kép, címer stb. bármilyen tartalmi jellegű forrás generáltatható mesterséges intelligenciával, de kódolási NEM. 
-
-Leadandó: github repo link, melyben a teljes weboldal és a tervezési dokumentáció található. (Tervezési pontban található információk összegyűjtése egy dokumentumban)
-
-Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - reszponzivitás biztosításaGit repository létrehozása - repoba oktatót is meghívni! Kódolás Összefűzés-->
-
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thury Vár | Végvár és Kultúra | Várpalota</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Old+Standard+TT:wght@400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Old+Standard+TT:wght@400;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
-    <header id="main-header">
-        <nav class="container">
+    <header id="fo-fejlec">
+        <nav class="tarolo">
             <div class="logo">THURY VÁR</div>
             <ul>
-                <li><a href="#history">Történet</a></li>
-                <li><a href="#present">A Vár Jelene</a></li>
-                <li><a href="#programs">Programok</a></li>
-                <li><a href="#contact">Elérhetőség</a></li>
-                <li><a href="#tickets" class="cta-nav">Jegyvásárlás</a></li>
+                <li><a href="#tortenet">Történet</a></li>
+                <li><a href="#jelen">A Vár Jelene</a></li>
+                <li><a href="#programok">Programok</a></li>
+                <li><a href="#kapcsolat">Elérhetőség</a></li>
+                <li><a href="#jegyek" class="kiemelt-gomb-nav">Jegyvásárlás</a></li>
             </ul>
         </nav>
-        <section id="home" class="hero">
-            <div class="hero-content">
+        <section id="kezdooldal" class="borito-kep">
+            <div class="borito-tartalom">
                 <h1>Thury Vár: A Végvár Lélegzete</h1>
                 <p>Évszázados küzdelmek, újjászületett kultúra Várpalota szívében.</p>
-                <a href="#programs" class="main-cta">Aktuális Események</a>
+                <a href="#programok" class="fo-gomb">Aktuális Események</a>
             </div>
         </section>
     </header>
 
     <main>
-        <section id="history" class="section-padding">
-            <div class="container">
-                <h2 class="section-title">📜 Időutazás a Thury Várban</h2>
+        <section id="tortenet" class="szekcio-koz">
+            <div class="tarolo">
+                <h2 class="szekcio-cim">Időutazás a Thury Várban</h2>
 
-                <article class="history-detail align-left">
-                    <div class="text-content">
-                        <h3>⚔️ 16. Század: A Végvári Harcok és Thury György Kora</h3>
-                        <p>A 16. század Várpalota számára a török terjeszkedés és a magyar végvárrendszer hősi küzdelmének korszaka. A vár a **Dunántúl egyik kulcsfontosságú végvárává** vált.</p>
-                        <p>A vár névadójának, **Thury György** várkapitánynak a legendája (1566) a magyar hadtörténet kiemelkedő része. Thury maroknyi sereggel védte meg az erődítményt a hatalmas török túlerővel szemben. Ez a védelmi harc a magyar **hősiesség és kitartás szimbóluma** lett.</p>
+                <article class="tortenet-reszlet balra-igazit">
+                    <div class="szoveg-tartalom">
+                        <h3>16. Század: A Végvári Harcok és Thury György Kora</h3>
+                        <p>A 16. század Várpalota számára a török terjeszkedés és a magyar végvárrendszer hősi
+                            küzdelmének korszaka. A vár a Dunántúl egyik kulcsfontosságú végvárává vált.</p>
+                        <p>A vár névadójának, Thury György várkapitánynak a legendája (1566) a magyar hadtörténet
+                            kiemelkedő része. Thury maroknyi sereggel védte meg az erődítményt a hatalmas török
+                            túlerővel szemben. Ez a védelmi harc a magyar hősiesség és kitartás szimbóluma lett.</p>
                     </div>
-                    <div class="image-content">
-                        
+                    <div class="kep-tartalom">
+                        <img src="kepek/2.png" alt="Thury György és a végvári harcok">
                     </div>
                 </article>
 
-                <article class="history-detail align-right">
-                    <div class="image-content">
-                        
+                <article class="tortenet-reszlet jobbra-igazit">
+                    <div class="kep-tartalom">
+                        <img src="kepek/3.png" alt="A vár barokk átépítése a 18. században">
                     </div>
-                    <div class="text-content">
-                        <h3>👑 18. Század: Újjászületés és Barokk Elegancia</h3>
-                        <p>A török kiűzését követően a vár elvesztette katonai funkcióját. A birtok a 18. században a **Zichy család** tulajdonába került, akik átfogó **barokk átépítésekbe** kezdtek.</p>
-                        <p>Az erődítményt kényelmes, korabeli ízlésnek megfelelő **kastéllyá** alakították át. A vár a Zichy-birtokok **központi igazgatási és gazdasági központjaként** szolgált. Ekkoriban nyerte el a vár palota jellege, amely ma is látható.</p>
+                    <div class="szoveg-tartalom">
+                        <h3>18. Század: Újjászületés és Barokk Elegancia</h3>
+                        <p>A török kiűzését követően a vár elvesztette katonai funkcióját. A birtok a 18. században a
+                            Zichy család tulajdonába került, akik átfogó barokk átépítésekbe kezdtek.</p>
+                        <p>Az erődítményt kényelmes, korabeli ízlésnek megfelelő kastéllyá alakították át. A vár a
+                            Zichy-birtokok központi igazgatási és gazdasági központjaként szolgált. Ekkoriban nyerte
+                            el a vár palota jellege, amely ma is látható.</p>
                     </div>
                 </article>
 
@@ -73,35 +71,39 @@ Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - res
 
         <hr>
 
-        <section id="present" class="section-padding section-white">
-            <div class="container">
-                <h2 class="section-title">🛡️ A Történelmi Helyszín Hasznosulása</h2>
-                <div class="feature-grid">
-                    <div class="feature-item">
-                        <span class="icon">🏛️</span>
+        <section id="jelen" class="szekcio-koz feher-hatter">
+            <div class="tarolo">
+                <h2 class="szekcio-cim">A Történelmi Helyszín Hasznosulása</h2>
+                <div class="funkcio-racs">
+                    <div class="funkcio-elem">
                         <h3>Múzeumi Élet</h3>
                         <p>A Thury Vár a magyar történelmi örökség és az ipartörténet páratlan találkozási pontja.</p>
                         <ul>
-                            <li>**Vegyesipari Múzeum:** Magyarország egyedülálló gyűjteménye a hazai **textil-, bőr-, gyógyszer- és vegyipar** fejlődését mutatja be.</li>
-                            <li>**Végvári és Történelmi Kiállítások:** Állandó tárlatok a **végvári életről** és a **török elleni harcokról**.</li>
+                            <li>Vegyesipari Múzeum: Magyarország egyedülálló gyűjteménye a hazai textil-, bőr-,
+                                gyógyszer- és vegyipar fejlődését mutatja be.</li>
+                            <li>Végvári és Történelmi Kiállítások: Állandó tárlatok a végvári életről és a
+                                török elleni harcokról.</li>
                         </ul>
                     </div>
-                    <div class="feature-item">
-                        <span class="icon">🎉</span>
+                    <div class="funkcio-elem">
                         <h3>Kulturális Központ</h3>
-                        <p>A vár ma már nem csupán egy emlékmű, hanem Várpalota pezsgő kulturális és közösségi központja.</p>
+                        <p>A vár ma már nem csupán egy emlékmű, hanem Várpalota pezsgő kulturális és közösségi
+                            központja.</p>
                         <ul>
-                            <li>**Rendezvényhelyszín:** A **Lovagterem** és a belső udvar elegáns **esküvőknek, konferenciáknak** ad otthont.</li>
-                            <li>**Fesztiválok és Programok:** Rendszeres nagyszabású történelmi programok, mint a **Várpalotai Történelmi Napok**.</li>
+                            <li>Rendezvényhelyszín: A Lovagterem és a belső udvar elegáns esküvőknek,
+                                konferenciáknak ad otthont.</li>
+                            <li>Fesztiválok és Programok: Rendszeres nagyszabású történelmi programok, mint a
+                                Várpalotai Történelmi Napok.</li>
                         </ul>
                     </div>
-                    <div class="feature-item">
-                        <span class="icon">☕</span>
+                    <div class="funkcio-elem">
                         <h3>Kikapcsolódás</h3>
-                        <p>A látogatói élmény teljessé tétele érdekében a vár a modern komfortot is biztosítja a történelmi környezetben.</p>
+                        <p>A látogatói élmény teljessé tétele érdekében a vár a modern komfortot is biztosítja a
+                            történelmi környezetben.</p>
                         <ul>
-                            <li>**Várkávézó:** Megpihenési lehetőség helyi termékekkel, kézműves kávékkal és süteményekkel.</li>
-                            <li>**Ajándékbolt:** Thury Várhoz kötődő szuvenírek, helyi kézműves termékek.</li>
+                            <li>Várkávézó: Megpihenési lehetőség helyi termékekkel, kézműves kávékkal és
+                                süteményekkel.</li>
+                            <li>Ajándékbolt: Thury Várhoz kötődő szuvenírek, helyi kézműves termékek.</li>
                         </ul>
                     </div>
                 </div>
@@ -110,45 +112,60 @@ Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - res
 
         <hr>
 
-        <section id="programs" class="section-padding section-programs">
-            <div class="container">
-                <h2 class="section-title">📅 Programok és Események</h2>
-                <div class="program-calendar-preview">
-                    <article class="event-box">
+        <section id="programok" class="szekcio-koz szekcio-programok">
+            <div class="tarolo">
+                <h2 class="szekcio-cim">Programok és Események</h2>
+                <div class="program-naptar-elonezet">
+                    <article class="esemeny-doboz">
                         <h4>Várjátékok és Vásár</h4>
-                        <p><strong>Július 20-22.</strong> | Végvári csaták, páncélos bemutatók, és korhű kézműves vásár a belső udvarban.</p>
+                        <p><strong>Július 20-22.</strong> | Végvári csaták, páncélos bemutatók, és korhű kézműves vásár
+                            a belső udvarban.</p>
                     </article>
-                    <article class="event-box">
+                    <article class="esemeny-doboz">
                         <h4>Múzeumok Éjszakája Fáklyafénnyel</h4>
-                        <p><strong>Augusztus 16.</strong> | Éjszakai tárlatvezetés a Vegyesipari Múzeumban, történelmi előadások.</p>
+                        <p><strong>Augusztus 16.</strong> | Éjszakai tárlatvezetés a Vegyesipari Múzeumban, történelmi
+                            előadások.</p>
                     </article>
                 </div>
                 <div style="text-align: center; margin-top: 2rem;">
-                    <a href="#" class="main-cta secondary-cta">Teljes Éves Programnaptár</a>
+                    <a href="#" class="fo-gomb masodlagos-gomb">Teljes Éves Programnaptár</a>
                 </div>
             </div>
         </section>
 
         <hr>
 
-        <section id="tickets" class="section-padding section-tickets">
-            <div class="container ticket-wrapper">
-                <h2 class="section-title">🎟️ Jegyvásárlás és Kedvezmények</h2>
-                <div class="ticket-content">
-                    <div class="ticket-prices">
+        <section id="jegyek" class="szekcio-koz szekcio-jegyek">
+            <div class="tarolo jegy-doboz">
+                <h2 class="szekcio-cim">Jegyvásárlás és Kedvezmények</h2>
+                <div class="jegy-tartalom">
+                    <div class="jegy-arak">
                         <h3>Belépőárak</h3>
                         <table>
-                            <tr><td>Felnőtt (Teljes árú)</td><td>4200 Ft</td></tr>
-                            <tr><td>Családi (2 felnőtt + 2 gyermek)</td><td>9900 Ft</td></tr>
-                            <tr><td>Diák/Nyugdíjas (Igazolvánnyal)</td><td>3000 Ft</td></tr>
-                            <tr><td>Csoportos (20 fő felett)</td><td>3800 Ft/fő</td></tr>
+                            <tr>
+                                <td>Felnőtt (Teljes árú)</td>
+                                <td>4200 Ft</td>
+                            </tr>
+                            <tr>
+                                <td>Családi (2 felnőtt + 2 gyermek)</td>
+                                <td>9900 Ft</td>
+                            </tr>
+                            <tr>
+                                <td>Diák/Nyugdíjas (Igazolvánnyal)</td>
+                                <td>3000 Ft</td>
+                            </tr>
+                            <tr>
+                                <td>Csoportos (20 fő felett)</td>
+                                <td>3800 Ft/fő</td>
+                            </tr>
                         </table>
-                        <p class="discount-note">**Részletes kedvezmények érvényesítése a pénztárnál vagy az online űrlapon.**</p>
+                        <p class="kedvezmeny-info">Részletes kedvezmények érvényesítése a pénztárnál vagy az online
+                            űrlapon.</p>
                     </div>
 
-                    <form class="ticket-form">
+                    <form class="jegy-urlap">
                         <h3>Online Jegyelőrendelés</h3>
-                        <div class="form-group">
+                        <div class="urlap-csoport">
                             <label for="type">Jegytípus</label>
                             <select id="type" name="type">
                                 <option value="full">Felnőtt (4200 Ft)</option>
@@ -156,16 +173,16 @@ Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - res
                                 <option value="family">Családi (9900 Ft)</option>
                             </select>
                         </div>
-                        <div class="form-group">
+                        <div class="urlap-csoport">
                             <label for="qty">Mennyiség</label>
                             <input type="number" id="qty" name="qty" min="1" value="1" required>
                         </div>
-                        <div class="form-group">
+                        <div class="urlap-csoport">
                             <label for="promo">Kedvezmény kód (opcionális)</label>
                             <input type="text" id="promo" name="promo" placeholder="Pl. KARTA2025">
                         </div>
-                        <p class="total-display">Becsült Összesen: <span>(Ár kalkuláció nélkül)</span></p>
-                        <button type="submit" class="main-cta">Tovább a Kosárhoz</button>
+                        <p class="osszegzes-kijelzo">Becsült Összesen: <span>(Ár kalkuláció nélkül)</span></p>
+                        <button type="submit" class="fo-gomb">Tovább a Kosárhoz</button>
                     </form>
                 </div>
             </div>
@@ -173,28 +190,29 @@ Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - res
 
         <hr>
 
-        <section id="contact" class="section-padding section-white">
-            <div class="container contact-layout">
-                <div class="contact-form-area">
-                    <h2 class="section-title">📞 Elérhetőség és Kapcsolat</h2>
-                    <form class="contact-form">
+        <section id="kapcsolat" class="szekcio-koz feher-hatter">
+            <div class="tarolo kapcsolat-elrendezes">
+                <div class="kapcsolat-urlap-terulet">
+                    <h2 class="szekcio-cim">Elérhetőség és Kapcsolat</h2>
+                    <form class="kapcsolat-urlap">
                         <input type="text" placeholder="Név" required>
                         <input type="email" placeholder="E-mail cím" required>
                         <textarea placeholder="Üzenet, kérdés, ajánlatkérés" rows="5" required></textarea>
-                        <button type="submit" class="main-cta secondary-cta">Küldés</button>
+                        <button type="submit" class="fo-gomb masodlagos-gomb">Küldés</button>
                     </form>
                 </div>
-                <div class="address-details">
+                <div class="cim-reszletek">
                     <h3>Kapcsolati Információk:</h3>
                     <p><strong>Cím:</strong> 8100 Várpalota, Hunyadi tér 1.</p>
                     <p><strong>Telefon:</strong> +36 (30) XXX-XXXX</p>
                     <p><strong>E-mail:</strong> info@thuryvar.hu</p>
-                    
+
                     <h3 style="margin-top: 1.5rem;">Megközelítés:</h3>
-                    <p>A vár a belváros szívében, a főtéren található. Ingyenes parkolás elérhető a vár közvetlen közelében. Buszmegálló (Várpalota, központ) 5 perc sétára.</p>
-                    
-                    <div class="map-placeholder">
-                        
+                    <p>A vár a belváros szívében, a főtéren található. Ingyenes parkolás elérhető a vár közvetlen
+                        közelében. Buszmegálló (Várpalota, központ) 5 perc sétára.</p>
+
+                    <div class="terkep-helye">
+
                     </div>
                 </div>
             </div>
@@ -202,10 +220,11 @@ Figma is használható, de nem kötelező Bootstrap verzió kiválasztása - res
     </main>
 
     <footer>
-        <div class="container">
+        <div class="tarolo">
             <p>&copy; 2025 Thury Vár. Történelmi örökség Várpalotán.</p>
         </div>
     </footer>
 
 </body>
+
 </html>
